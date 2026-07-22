@@ -10,10 +10,10 @@ Tárold őket egy listában.
 A függvény segítségével számold meg, hány páros számot adott meg a felhasználó.
 Írd ki az eredményt."""
 
-def is_even()
+def is_even():
 	x=input("Adjon meg egy számot!")
 	if x == "":
-	return
+		return
 	elif int(x) % 2 == 0:
 		print("páros")
 	else:
